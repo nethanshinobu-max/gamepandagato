@@ -1,0 +1,13 @@
+server.log
+tunnel.log
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+assets/raw/
+Free Pixel Art Explosions.zip
+assets/_imports/*
+!assets/_imports/forest/
+!assets/_imports/forest/**
+!assets/_imports/mossy/
+!assets/_imports/mossy/**
